@@ -20,5 +20,13 @@ const back = readFileSync(target, "utf8");
 if (back.length < 1 || back.length > 1000) throw new Error(`length gate: ${back.length} chars, need 1-1000`);
 if (Buffer.byteLength(back, "utf8") !== back.length) throw new Error("ascii gate: non-ASCII bytes present");
 if (back.trim().length === 0) throw new Error("content gate: whitespace only");
+// Extra guards added after the first local run: reject control characters
+// other than newline, and require the recipe's four labelled sections so
+// a truncated edit can never slip through silently.
+if (/[\x00-\x08\x0b-\x1f\x7f]/.test(back)) throw new Error("content gate: control character present");
+for (const section of ["SAUCE:", "BASE:", "METHOD", "VARIATIONS:"]) {
+  if (!back.includes(section)) throw new Error(`content gate: missing section ${section}`);
+}
 if (back !== RECIPE) throw new Error("read-back mismatch");
-console.log(`entry ok: ${back.length} chars`);
+const words = back.trim().split(/\s+/).length;
+console.log(`entry ok: ${back.length} chars, ${words} words`);
