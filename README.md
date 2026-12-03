@@ -1,8 +1,8 @@
 # The Seriously Upgraded Fried Rice Recipe
 
-![badge](https://make.fun/badge/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e.svg)
-![rank](https://make.fun/badge/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e/rizalarkana77/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e/rank.svg)
-![reward](https://make.fun/badge/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e/rizalarkana77/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e/reward.svg)
+[![badge](https://make.fun/badge/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e.svg)](https://make.fun/bounty/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e)
+[![rank](https://make.fun/badge/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e/rizalarkana77/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e)
+[![reward](https://make.fun/badge/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e/rizalarkana77/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e)
 
 Entry for the make.fun competition "The Seriously Upgraded Fried Rice Recipe":
 one complete recipe that turns a bowl of plain cooked rice into a seriously
